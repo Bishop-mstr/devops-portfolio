@@ -7,10 +7,9 @@ Now do you remember? Who you are? What you were meant to do? I cheated death, th
 Стати найкращим прибиральником.
 
 # Технології 
-## Вже знаю
+* **Вже знаю:**
 notepad
-## Планую Вивчити
-
+* **Планую Вивчити:**
 Git, VS Code, Linux/WSL, Docker, Docker Compose, Python, FastAPI, Pydantic, SQLAlchemy, Alembic, Pytest, Poetry, Asyncio, REST API, GraphQL, WebSockets, JavaScript, TypeScript, Vue.js, Pinia, Vue Router, HTML5, CSS3, Tailwind CSS, Vite, Node.js, npm, PostgreSQL, SQLite, Redis, MongoDB, Nginx, Caddy, Bash, Zsh, SSH, GitHub, GitHub Actions, GitLab CI, Jenkins, Kubernetes, Helm, Terraform, Ansible, AWS, GCP, Azure, Cloudflare, Prometheus, Grafana, Loki, ELK Stack, Sentry, OpenTelemetry, Celery, RabbitMQ, Kafka, Postman, Swagger/OpenAPI, Make, SonarQube, Trivy
 
 # План розвитку на рік 
@@ -18,3 +17,5 @@ Fix my circadian rhythm
 
 # Контакти 
 Скажіть моє ім'я і я прийду.
+- GitHub: [Bishop-mstr](https://github.com/Bishop-mstr)
+- Email: kulchytskyi.yevhen@chnu.edu.ua
