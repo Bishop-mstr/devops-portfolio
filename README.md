@@ -6,9 +6,6 @@ Now do you remember? Who you are? What you were meant to do? I cheated death, th
 # Професійна мета в DevOps 
 Стати найкращим прибиральником.
 
-# Професійна мета в DevOps
-Стати найкращим прибиральником.
-
 # Технології
 * **Вже знаю:**
 notepad
