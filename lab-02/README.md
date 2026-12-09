@@ -6,5 +6,5 @@
 
 ## Завдання 2
 https://github.com/StanislavHst/team-devops-handbook/pull/5
-<img width="442" height="92" alt="{A7CFA869-9A4A-44A6-8CB7-AD06DB26CB69}" src="https://github.com/user-attachments/assets/59aa815e-2e98-4352-aa5d-f4ecfe6c54a6" />
-<img width="886" height="429" alt="{A6FC4D0A-82A4-4887-B041-87EA98507ABB}" src="https://github.com/user-attachments/assets/2de3dfaa-7a6a-4de2-a81e-4e7388ed50c2" />
+<img width="1309" height="442" alt="{9CF66843-1A0E-48AF-8602-D60A5F747684}" src="https://github.com/user-attachments/assets/bbb52af8-c6c4-43ed-be05-c3e1704bea9a" />
+
