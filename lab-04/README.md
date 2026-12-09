@@ -5,7 +5,7 @@
 * **Backend API (`wishlist-api`):** https://github.com/StanislavHst-devops/withlist-api
 
 ## Мій внесок
-У командному проєкті WishList (вебзастосунок для керування списками бажань із FastAPI/PostgreSQL/Redis на бекенді та Vue 3/TypeScript на фронтенді) я відповідав за налаштування CI-конвеєра для UI та локальний запуск усього стеку:
+У командному проєкті WishList я відповідав за налаштування CI-конвеєра для UI та локальний запуск усього стеку:
 
 * У репозиторії `wishlist-ui` створив файл `.github/workflows/ci.yml` для автоматичної перевірки коду при кожному `push` та `pull_request` у гілку `main`.
 * Закріпив конкретні версії ОС (`ubuntu-24.04`), Node.js (`20.18.0`) та GitHub Actions (`checkout@v4.2.2`, `setup-node@v4.2.0`, `upload-artifact@v4.6.0`), щоб збірка не залежала від неконтрольованих оновлень середовища.
