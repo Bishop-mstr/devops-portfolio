@@ -29,7 +29,7 @@
 
 ### 1. Клонування репозиторіїв
 mkdir wishlist-local && cd wishlist-local
-git clone <URL_ФОРКУ_WISHLIST_API> wishlist-api
+git clone https://github.com/StanislavHst-devops/withlist-api wishlist-api
 git clone https://github.com/StanislavHst/wishlist-ui.git wishlist-ui
 
 ### 2. Налаштування `.env` та запуск PostgreSQL, Redis і API
