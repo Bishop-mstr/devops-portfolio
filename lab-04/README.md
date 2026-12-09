@@ -5,12 +5,12 @@
 * **Backend API (`wishlist-api`):** https://github.com/StanislavHst-devops/withlist-api
 
 ## Мій внесок
-У командному проєкті WishList (вебзастосунок для керування списками бажань із FastAPI/PostgreSQL/Redis на бекенді та Vue 3/TypeScript на фронтенді) я відповідав(ла) за налаштування CI-конвеєра для UI та локальний запуск усього стеку:
+У командному проєкті WishList (вебзастосунок для керування списками бажань із FastAPI/PostgreSQL/Redis на бекенді та Vue 3/TypeScript на фронтенді) я відповідав за налаштування CI-конвеєра для UI та локальний запуск усього стеку:
 
-* У репозиторії `wishlist-ui` створив(ла) файл `.github/workflows/ci.yml` для автоматичної перевірки коду при кожному `push` та `pull_request` у гілку `main`.
-* Закріпив(ла) конкретні версії ОС (`ubuntu-24.04`), Node.js (`20.18.0`) та GitHub Actions (`checkout@v4.2.2`, `setup-node@v4.2.0`, `upload-artifact@v4.6.0`), щоб збірка не залежала від неконтрольованих оновлень середовища.
-* Налаштував(ла) кешування `npm`-залежностей через `package-lock.json` та відтворюване встановлення командою `npm ci`.
-* Вибудував(ла) перевірки від найдешевших до найдорожчих: перевірка стилю (`npm run lint`), перевірка типів (`npx vue-tsc -b`), збірка (`npm run build`) і збереження результату `dist/` в артефакт `ui-dist-bundle`.
+* У репозиторії `wishlist-ui` створив файл `.github/workflows/ci.yml` для автоматичної перевірки коду при кожному `push` та `pull_request` у гілку `main`.
+* Закріпив конкретні версії ОС (`ubuntu-24.04`), Node.js (`20.18.0`) та GitHub Actions (`checkout@v4.2.2`, `setup-node@v4.2.0`, `upload-artifact@v4.6.0`), щоб збірка не залежала від неконтрольованих оновлень середовища.
+* Налаштував кешування `npm`-залежностей через `package-lock.json` та відтворюване встановлення командою `npm ci`.
+* Вибудував перевірки від найдешевших до найдорожчих: перевірка стилю (`npm run lint`), перевірка типів (`npx vue-tsc -b`), збірка (`npm run build`) і збереження результату `dist/` в артефакт `ui-dist-bundle`.
 * Зміни оформлено та злито через Pull Request: https://github.com/StanislavHst/wishlist-ui/pull/2.
 
 ## Як працює UI-конвеєр (`.github/workflows/ci.yml`)
