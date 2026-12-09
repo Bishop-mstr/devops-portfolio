@@ -60,7 +60,9 @@ npm run dev
 3. Оновити сторінку (`F5`): створені дані зберігаються, тобто UI реально взаємодіє з API та PostgreSQL.
 
 
-1. <img width="220" height="20" alt="зображення" src="https://github.com/user-attachments/assets/004ad9ee-c127-4946-8cd8-3435010e0232" />
+##
+
+<img width="220" height="20" alt="зображення" src="https://github.com/user-attachments/assets/004ad9ee-c127-4946-8cd8-3435010e0232" />
 <img width="375" height="86" alt="{F52BA4FA-0546-4962-AD68-15B6F622885B}" src="https://github.com/user-attachments/assets/f414b2b4-6134-4b15-a62d-04d0e4c16892" />
 
 <img width="323" height="207" alt="{5D893D66-B004-4753-95D5-63367AAB2A8A}" src="https://github.com/user-attachments/assets/0dbf2c9b-9e63-4a19-94cc-2875a714b0f5" />
