@@ -1,4 +1,4 @@
-## Лаборатонра 3
+## Лабораторна 3
 
 ## Завдання 1. Скрипт резервного копіювання (`backup.sh`)
 <img width="940" height="197" alt="{DB639FA2-055D-4C37-9841-D0E8A72CAF87}" src="https://github.com/user-attachments/assets/ecdae4d2-4a24-466c-89c4-e46bd2500d63" />
