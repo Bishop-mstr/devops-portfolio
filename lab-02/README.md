@@ -8,3 +8,6 @@
 https://github.com/StanislavHst/team-devops-handbook/pull/5
 <img width="1309" height="442" alt="{9CF66843-1A0E-48AF-8602-D60A5F747684}" src="https://github.com/user-attachments/assets/bbb52af8-c6c4-43ed-be05-c3e1704bea9a" />
 
+
+## Завдання 6
+<img width="534" height="90" alt="{06AAE2D8-A6BB-4B36-A1F9-8719F532BDB3}" src="https://github.com/user-attachments/assets/e7576082-3c98-4fd1-8851-3a67fd833f3b" />
