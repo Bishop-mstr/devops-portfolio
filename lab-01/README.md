@@ -1,6 +1,7 @@
 # Лабораторна 1
 ## Завдання 1
-<img width="543" height="73" alt="{D93F8D08-B84E-45F6-96AB-57BB0833C87C}" src="https://github.com/user-attachments/assets/0594ac01-e343-4b31-9c96-96a75fb5ac5e" />
+<img width="724" height="121" alt="{89756CF2-3430-498E-9FE8-7DDA1FF236FF}" src="https://github.com/user-attachments/assets/7a9c0381-9313-48fe-966c-cc9cb81d4007" />
+
 
 У Windows рядок закінчується на \r\n (CRLF), на Linux та Mac на \n (LF). Щоб не здавалась, що весь файл змінився через зміну закінчення рядка.
 
