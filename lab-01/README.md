@@ -1,4 +1,4 @@
-# Лабараторна 1
+# Лабораторна 1
 ## Завдання 1
 <img width="543" height="73" alt="{D93F8D08-B84E-45F6-96AB-57BB0833C87C}" src="https://github.com/user-attachments/assets/0594ac01-e343-4b31-9c96-96a75fb5ac5e" />
 
