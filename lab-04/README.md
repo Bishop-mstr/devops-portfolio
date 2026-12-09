@@ -1,5 +1,3 @@
-# Лабораторна 4
-
 # Лабораторна робота 4: Безперервна інтеграція (CI)
 
 ## Командні репозиторії (форки)
@@ -75,3 +73,5 @@ npm run dev
 3. https://github.com/StanislavHst/wishlist-ui/actions
 https://github.com/StanislavHst/wishlist-ui/pull/2
 <img width="1322" height="856" alt="{A537CCFD-F22F-4077-924A-C59767C7B768}" src="https://github.com/user-attachments/assets/34a99c24-32c7-43db-80f6-1e064b49107f" />
+<img width="1920" height="750" alt="{4760106E-8C78-400F-898B-8202D41CEA39}" src="https://github.com/user-attachments/assets/a9a0da9f-a25d-49c0-bd7c-964335a49a50" />
+
